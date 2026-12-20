@@ -1,17 +1,44 @@
+# Hey, I'm Dipanshu! 👋
 
-# 💫 About Me:
-<br> I'm a 3rd-year Computer Science & Engineering student at NIT Calicut, passionate about building fast, reliable, and meaningful software.<br><br> I love solving problems — whether it's optimizing algorithms, building developer tools, or creating backend systems that just work. My current interests lie in:<br> ⚙️ Systems Programming (Operating Systems & Compilers)<br> 🧠 Competitive Programming (Current CF Rating: 1700+)<br> 🛠️ Developer Tools and Open Source Contributions<br> 🐍 Python, C++, Bash, FastAPI, Flask, Django<br><br>🧪 Recently, I finished working on **Ramora**, an ultra-fast and reliable caching engine<br><br>🧠 I'm currently diving deep into:<br>- Writing my own **Compiler** and eventually an **Operating System**<br>- Understanding the internals of *OSTEP* and Compiler Theory<br><br>💬 Ask me about anything: Competitive Coding, Linux, or System Internals. I'll either give an answer or learn something new.<br><br><br><br>
+I'm a 3rd-year Computer Science student at **NIT Calicut**, interested in building fast, reliable software and understanding how things work under the hood.
 
+I enjoy working on systems, solving algorithmic problems, and building tools that make developers' lives easier.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/dipanshu-tiwari115/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dipanshutiwari115@gmail.com) 
+### What I'm interested in
+- Systems Programming & Linux Internals
+- Backend Engineering & Distributed Systems
+- Competitive Programming
+- Open Source Development
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dipanshu-tiwari&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=dipanshu-tiwari&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dipanshu-tiwari&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### Currently Exploring
+- Operating Systems and Compiler Internals
+- Distributed Systems
+- Open Source Contributions
+
+### Tech Stack
+
+**Languages:** C, C++, Python, Bash  
+**Backend:** FastAPI, Flask, Django  
+**Infrastructure:** Linux, Docker, PostgreSQL, Redis, Nginx  
+**Tools:** Git, GitHub, Prometheus, Grafana
+
+### Projects
+
+- **Ramora** — A high-performance, Redis-inspired caching engine built in C.
+- **ByteBattles** — An online judge platform with distributed judging, Docker-based sandboxing, and monitoring infrastructure.
+
+### Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/dipanshu-tiwari115/)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:dipanshutiwari115@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-orange?logo=codeforces)](https://codeforces.com/profile/dipanshu115)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=dipanshu-tiwari&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=dipanshu-tiwari&theme=dark&hide_border=true&show_icons=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=dipanshu-tiwari&theme=dark&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=dipanshu-tiwari&theme=dark&hide_border=true&layout=compact)
